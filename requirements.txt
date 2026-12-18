@@ -1,0 +1,37 @@
+# SignalMine X — research-grade Agentic AI MVP
+# Python 3.11 recommended. Use a virtual environment.
+# Install with: python -m pip install -r requirements.txt
+
+# Gemini Developer API SDK (use an eligible FREE TIER project only)
+google-genai>=1.0.0
+
+# Stateful agent orchestration and SQLite checkpointing
+langgraph>=1.0.0,<2.0.0
+langgraph-checkpoint-sqlite>=2.0.0
+
+# Data contracts and configuration
+pydantic>=2.10.0,<3.0.0
+pydantic-settings>=2.7.0
+python-dotenv>=1.0.1
+
+# Data ingestion, normalization and local evidence graph
+pandas>=2.2.0
+networkx>=3.3
+rank-bm25>=0.2.2
+rapidfuzz>=3.10.0
+pypdf>=5.1.0
+python-docx>=1.1.2
+
+# UI, visualization and resilience
+streamlit>=1.41.0
+plotly>=5.24.0
+tenacity>=9.0.0
+
+# Tests and code quality
+pytest>=8.3.4
+pytest-cov>=6.0.0
+pytest-mock>=3.14.0
+ruff>=0.8.0
+
+# Optional typing compatibility for supported Python versions
+typing-extensions>=4.12.0

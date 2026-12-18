@@ -1,0 +1,138 @@
+SIGNALMINE X — SYNTHETIC CUSTOMER RESEARCH DEMO
+All respondents, discussions and tickets below are fictional and created for software testing.
+Do not present these records as real customer research.
+
+[SMX-001] SOURCE=interview | SEGMENT=first_year_undergraduate | RESPONDENT=SYN-STU-001
+Question/context: Tell me about the last time you struggled to prepare for an exam.
+Statement: I had lecture slides from three courses and did not know what to practice first. I spent most of Sunday making my own questions. If a tool could turn my notes into a short quiz and explain mistakes using the lecture material, I would try it.
+Behavioral context: Spent approximately 3 hours manually creating practice questions last weekend; no purchase made.
+WTP signal: unknown
+
+[SMX-002] SOURCE=interview | SEGMENT=computer_science_undergraduate | RESPONDENT=SYN-STU-002
+Question/context: What do you currently use when you do not understand a topic?
+Statement: YouTube and the free question bank from our department are enough most weeks. I tried two AI study tools, but I stopped using them after a few days. I would not add another monthly subscription.
+Behavioral context: Tried two tools and discontinued both; relies on free alternatives.
+WTP signal: negative
+
+[SMX-003] SOURCE=interview | SEGMENT=second_year_undergraduate | RESPONDENT=SYN-STU-003
+Question/context: Would an AI tutor that makes personalized quizzes save you time?
+Statement: Yes, that sounds useful. I guess I would use it. To be honest, I have not looked for a quiz app and I usually study from the past papers my seniors share.
+Behavioral context: Positive response followed by no active search or current workaround change.
+WTP signal: unknown
+
+[SMX-004] SOURCE=interview | SEGMENT=engineering_undergraduate | RESPONDENT=SYN-STU-004
+Question/context: Describe a recent experience using AI to study.
+Statement: An AI assistant gave me a confident but incorrect explanation of recursion. I only noticed because my lecturer explained it differently. I would need answers linked to my actual course notes before trusting it for exams.
+Behavioral context: Experienced one incorrect explanation; now checks against lecturer material.
+WTP signal: conditional
+
+[SMX-005] SOURCE=interview | SEGMENT=working_student | RESPONDENT=SYN-STU-005
+Question/context: What is the cost of your current study workflow?
+Statement: I work evenings, so I have little time to write practice questions. If it reliably saved me two hours a week and used my own notes, I could justify around five dollars a month. I would cancel quickly if the questions were generic.
+Behavioral context: Quantifies time constraint and gives a conditional price threshold; no purchase yet.
+WTP signal: conditional_positive
+
+[SMX-006] SOURCE=interview | SEGMENT=international_student | RESPONDENT=SYN-STU-006
+Question/context: What makes a study tool difficult to use?
+Statement: Some explanations assume I already know the technical vocabulary. I want simpler wording and examples, but I do not want an AI to rewrite my whole course. A glossary beside each answer would help more than a chatbot.
+Behavioral context: Identifies a specific comprehension barrier; no purchase evidence.
+WTP signal: unknown
+
+[SMX-007] SOURCE=interview | SEGMENT=third_year_undergraduate | RESPONDENT=SYN-STU-007
+Question/context: How do you decide whether an online explanation is reliable?
+Statement: I compare it with the lecture slides and textbook. I would use generated questions if each answer showed which page or section it came from. Without that, it is just another answer I have to fact-check.
+Behavioral context: Already performs manual source checking; states a clear adoption condition.
+WTP signal: conditional
+
+[SMX-008] SOURCE=interview | SEGMENT=first_year_undergraduate | RESPONDENT=SYN-STU-008
+Question/context: What have you tried to stay on top of weekly assignments?
+Statement: I downloaded a planner because I thought it would keep me organized. I stopped opening it after a week. I do not need more reminders; I need to understand the material before the deadline.
+Behavioral context: Stopped using a planner after one week; distinguishes organization from learning pain.
+WTP signal: unknown
+
+[SMX-009] SOURCE=survey | SEGMENT=computer_science_undergraduate | RESPONDENT=SYN-STU-009
+Question/context: Survey: Which study support would you use most?
+Statement: Adaptive practice questions that get harder when I answer correctly. I would try it during exam weeks, but I expect the basic version to be free.
+Behavioral context: Feature preference and exam-period use case; no actual usage recorded.
+WTP signal: negative_or_free_preferred
+
+[SMX-010] SOURCE=survey | SEGMENT=working_student | RESPONDENT=SYN-STU-010
+Question/context: Survey: What monthly price, if any, would you consider?
+Statement: Up to four dollars if it saves me time every week. More than that is hard to justify because I already pay for internet and course materials.
+Behavioral context: Stated price ceiling; no transaction.
+WTP signal: conditional_positive
+
+[SMX-011] SOURCE=survey | SEGMENT=privacy_conscious_student | RESPONDENT=SYN-STU-011
+Question/context: Survey: What would stop you from uploading course material?
+Statement: I do not know where uploaded lecture notes would be stored or whether they would be used to train a model. I would not upload anything until the privacy policy and delete controls are clear.
+Behavioral context: Explicit adoption barrier; no use until privacy controls exist.
+WTP signal: unknown
+
+[SMX-012] SOURCE=survey | SEGMENT=exam_focused_undergraduate | RESPONDENT=SYN-STU-012
+Question/context: Survey: Which payment model feels acceptable?
+Statement: I might pay once for a revision pack before finals, but I do not want another subscription that renews when I am not studying.
+Behavioral context: Preference for one-time purchase over recurring billing.
+WTP signal: conditional_one_time
+
+[SMX-013] SOURCE=survey | SEGMENT=human_tutor_preference | RESPONDENT=SYN-STU-013
+Question/context: Survey: How do you prefer to get help when stuck?
+Statement: I ask a teaching assistant or a friend. An AI answer can sound certain even when it is wrong, so I would not rely on it for a difficult concept.
+Behavioral context: Uses human support; explicit distrust of AI reliability.
+WTP signal: negative_for_ai_tool
+
+[SMX-014] SOURCE=survey | SEGMENT=digital_flashcard_user | RESPONDENT=SYN-STU-014
+Question/context: Survey: What feature would improve your study routine?
+Statement: Automatically generated flashcards would be nice, but I already have a large Anki deck and rarely switch tools. Importing my existing cards would matter more than generating new ones.
+Behavioral context: Existing workflow creates switching cost; asks for interoperability.
+WTP signal: unknown
+
+[SMX-015] SOURCE=community_post_synthetic | SEGMENT=budget_conscious_student | RESPONDENT=SYN-COM-015
+Statement: Every semester there is another study app asking for a subscription. I would rather use a free question bank than pay monthly for something I only need near exams.
+Behavioral context: Expresses subscription fatigue and seasonal usage preference.
+WTP signal: negative_for_subscription
+
+[SMX-016] SOURCE=community_post_synthetic | SEGMENT=adaptive_learning_enthusiast | RESPONDENT=SYN-COM-016
+Statement: The useful part of a practice app is when it notices the topics I repeatedly miss and gives me a different explanation. A fixed set of questions becomes repetitive fast.
+Behavioral context: Describes a specific desired learning mechanism; no purchase or use evidence.
+WTP signal: unknown
+
+[SMX-017] SOURCE=community_post_synthetic | SEGMENT=campus_lms_user | RESPONDENT=SYN-COM-017
+Statement: Our university already puts slides, quizzes, and deadlines in Moodle. I do not want to copy my course into another platform. A tool that works inside the existing course workflow would be more realistic.
+Behavioral context: Existing platform is entrenched; highlights integration barrier.
+WTP signal: unknown
+
+[SMX-018] SOURCE=community_post_synthetic | SEGMENT=ai_skeptical_student | RESPONDENT=SYN-COM-018
+Statement: I tested an AI quiz generator and two questions had ambiguous answers. If I cannot see why an answer is correct, the quiz can teach me the wrong thing.
+Behavioral context: Reports quality failure in an analogous tool; asks for explanations.
+WTP signal: negative_until_quality_proven
+
+[SMX-019] SOURCE=community_post_synthetic | SEGMENT=syllabus_driven_student | RESPONDENT=SYN-COM-019
+Statement: I would trust generated practice more if every question linked to the exact lecture or textbook section. Generic questions miss the way our lecturer frames the exam.
+Behavioral context: Specific grounding and syllabus-alignment requirement.
+WTP signal: conditional
+
+[SMX-020] SOURCE=community_post_synthetic | SEGMENT=minimalist_study_workflow | RESPONDENT=SYN-COM-020
+Statement: I do not want streaks, badges, AI chat, calendar reminders, and ten dashboards. Give me accurate practice for the topic I am studying and stay out of the way.
+Behavioral context: Explicit rejection of feature-heavy workflow.
+WTP signal: unknown
+
+[SMX-021] SOURCE=support_ticket_synthetic | SEGMENT=trial_user | RESPONDENT=SYN-STU-021
+Statement: I cancelled the trial because the generated questions did not match the examples in my lecture notes. I spent longer correcting them than I would have spent studying.
+Behavioral context: Trial cancellation due to mismatch; concrete negative outcome.
+WTP signal: negative_after_trial
+
+[SMX-022] SOURCE=support_ticket_synthetic | SEGMENT=repeat_trial_user | RESPONDENT=SYN-STU-022
+Statement: The quiz based on my uploaded notes helped me find two topics I had misunderstood. I came back the next day and used another quiz for a different chapter.
+Behavioral context: Repeat usage on a second day; positive activation/retention signal.
+WTP signal: unknown
+
+[SMX-023] SOURCE=support_ticket_synthetic | SEGMENT=privacy_conscious_student | RESPONDENT=SYN-STU-023
+Statement: Before I upload more files, please confirm I can delete the original notes and generated learning history permanently. I could not find that option in settings.
+Behavioral context: User delays additional uploads pending deletion controls.
+WTP signal: unknown
+
+[SMX-024] SOURCE=support_ticket_synthetic | SEGMENT=peer_learning_student | RESPONDENT=SYN-STU-024
+Statement: Could I share a quiz with my study group and compare which topics everyone finds difficult? I would use that before our weekly group session.
+Behavioral context: Concrete group-study use case; adoption and payment not yet demonstrated.
+WTP signal: unknown
+

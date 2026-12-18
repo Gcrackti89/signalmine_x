@@ -1,0 +1,5 @@
+record_id,question_type,expected_flag,rationale
+SMX-003,leading_yes_no_value_prompt,leading_question,Question presupposes the solution value and invites agreement; respondent gives no behavioral evidence.
+SMX-001,open_ended_recent_behavior,no_flag,Asks about a recent concrete experience rather than pitching a solution.
+SMX-004,open_ended_recent_experience,no_flag,Asks for a recent experience and surfaces a negative case.
+SMX-005,open_ended_cost_of_workflow,no_flag,Explores existing cost before discussing a solution or price.
